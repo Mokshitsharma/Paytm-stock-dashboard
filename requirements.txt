@@ -1,0 +1,3 @@
+# Third-party imports found in the code, without pinned versions.
+pandas
+yfinance
