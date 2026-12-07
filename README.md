@@ -9,6 +9,17 @@
 
 </div>
 
+## Problem statement
+
+Paytm listed in November 2021 at ₹2,150 and fell sharply soon after. Investors and students want to see how
+the price moved around key events and how it compares with other financial stocks over the same period.
+
+## Solution
+
+Four Python scripts download Paytm and peer price histories with yfinance, add an event timeline, and clean
+and merge everything into one dataset. Power BI dashboards read that dataset and show the price with events
+annotated next to the peers.
+
 ## ✨ Highlights
 
 - Four-script pipeline: prices, events, competitors, clean and merge
@@ -40,6 +51,23 @@ python scripts/03_competitors_data.py
 python scripts/04_clean_merge.py
 ```
 
+## Tech stack
+
+Python, pandas, yfinance, Power BI.
+
+## Results
+
+Power BI dashboards (in `powerbi/`) show Paytm's price since its IPO with key events marked, and its
+performance against Jio Financial, HDFC Bank, ICICI Bank and SBI.
+
+## Limitations and future work
+
+- Price data comes from Yahoo Finance and can have gaps.
+- Events are a hand-made list; add news-based event detection.
+
+
 ---
 
 <div align="center"><sub>Built by <a href="https://github.com/Mokshitsharma">Mokshit Sharma</a> · <a href="https://mokshitsharma27.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/mokshit-sharma-75b5ab305">LinkedIn</a></sub></div>
+
+<!-- 8-layer -->
